@@ -2,7 +2,7 @@
 
 Side-by-side evaluations of large language model responses, scored on a fixed four-part rubric, plus a case study of a claim-by-claim accuracy review.
 
-**Jonathan Scott** · AI Data Annotator and AI Automation Specialist · Hobart, Indiana · [nuroworks.com](https://nuroworks.com)
+**Jonathan Scott** · AI Data Annotator and AI Automation Specialist · Hobart, Indiana · [nuroworks.com](https://nuroworks.com) · [LinkedIn](https://www.linkedin.com/in/nuroworks/)
 
 ## What's here
 
